@@ -1,1 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Chatbot</title>
 
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #4a6cf7, #6d28d9);
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .buttons a {
+      text-decoration: none;
+      padding: 12px 20px;
+      margin: 5px;
+      border-radius: 8px;
+      display: inline-block;
+      font-weight: bold;
+    }
+
+    .primary {
+      background: white;
+      color: #4a6cf7;
+    }
+
+    .secondary {
+      border: 1px solid white;
+      color: white;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #93c5fd;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #60a5fa;
+    }
+
+    code {
+      background: #020617;
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: #38bdf8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>RAG Chatbot</h1>
+  <p>Retrieval-Augmented Generation powered conversational AI</p>
+</header>
+
+<section>
+  <h2>🚀 Overview</h2>
+  <p>
+    This project implements a <strong>Retrieval-Augmented Generation (RAG)</strong> chatbot
+    that combines vector search with large language models to provide accurate,
+    context-aware responses from your own data.
+  </p>
+</section>
+
+<section>
+  <h2>⚙️ How It Works</h2>
+  <div class="features">
+    <div class="card">
+      <h3>1. Ingestion</h3>
+      <p>Documents are chunked and embedded into vectors.</p>
+    </div>
+    <div class="card">
+      <h3>2. Retrieval</h3>
+      <p>Relevant chunks are fetched using semantic search.</p>
+    </div>
+    <div class="card">
+      <h3>3. Generation</h3>
+      <p>The LLM generates answers using retrieved context.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>✨ Features</h2>
+  <div class="features">
+    <div class="card">
+      <h3>Context-Aware Answers</h3>
+      <p>Grounded responses using your own data.</p>
+    </div>
+    <div class="card">
+      <h3>Plug-and-Play</h3>
+      <p>Easily swap vector DBs and models.</p>
+    </div>
+    <div class="card">
+      <h3>Scalable</h3>
+      <p>Designed for production-ready deployments.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Built with ❤️ | RAG Chatbot Project
+</footer>
+
+</body>
+</html>
